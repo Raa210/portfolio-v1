@@ -1,0 +1,18 @@
+{
+  "deviceId": "PIP-RIFKI // OS v4.0",
+  "handle": "rifki",
+  "name": "Rifki Ramdani Azis",
+  "title": "Fullstack Web Developer, Helpdesk, & IoT Engineering",
+  "location": "Bekasi, Indonesia",
+  "focus": "Web engineering, interactive interfaces, and practical software systems.",
+  "bio": [
+    "Welcome to my personal terminal archive. I am Rifki, an Informatics student building software step by step, from small web experiments to structured full-stack applications.",
+    "Informatics Engineering student at Universitas Paramadina specializing in Web Development and IoT, with hands-on experience in Next.js, React, and Laravel. Recently completed an IT Support internship at Ridhoka Salma Hospital, gaining practical experience in troubleshooting, network monitoring, and system configuration. Eager to contribute to impactful digital products and open to internships and collaborative projects."
+  ],
+  "gauges": [
+    { "label": "SYS", "level": 8 }, 
+    { "label": "WEB", "level": 8 },
+    { "label": "LOG", "level": 7 },
+    { "label": "DOC", "level": 6 }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "exp-01",
+    "category": "EXPERIENCE",
+    "title": "IT Support Internship",
+    "organization": "Hospital (Bekasi) [PLACEHOLDER DETAILS]",
+    "period": "[DATE PLACEHOLDER]",
+    "description": "Completed an IT Support internship in a hospital environment in Bekasi. Handled day-to-day workstation support, basic hardware/network checks, and user assistance. Replace date range and specific duties with your verified record.",
+    "objectives": [
+      {
+        "text": "Assist staff with workstation and peripheral troubleshooting",
+        "done": true,
+        "optional": false
+      },
+      {
+        "text": "Support routine system and local network availability checks",
+        "done": true,
+        "optional": false
+      },
+      {
+        "text": "[PLACEHOLDER] Add verified internship dates and key deliverables",
+        "done": false,
+        "optional": false
+      },
+      {
+        "text": "(Optional) Document recurring support tickets into quick-reference notes",
+        "done": true,
+        "optional": true
+      }
+    ]
+  },
+  {
+    "id": "edu-01",
+    "category": "EDUCATION",
+    "title": "Informatics Program",
+    "organization": "Universitas Paramadina",
+    "period": "[IN PROGRESS - ADD YEARS]",
+    "description": "Undergraduate study in Informatics at Universitas Paramadina, focusing on software engineering fundamentals, web development, and applied computing systems. Update with exact enrollment years and coursework highlights.",
+    "objectives": [
+      {
+        "text": "Core foundations in programming, algorithms, and data structures",
+        "done": true,
+        "optional": false
+      },
+      {
+        "text": "Applied web engineering and interface design projects",
+        "done": false,
+        "optional": false
+      },
+      {
+        "text": "[PLACEHOLDER] Add verified graduation year, GPA, or thesis topic if desired",
+        "done": false,
+        "optional": false
+      },
+      {
+        "text": "(Optional) Campus tech workshops and peer coding sessions",
+        "done": true,
+        "optional": true
+      }
+    ]
+  }
+]

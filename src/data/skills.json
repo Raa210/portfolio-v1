@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sk-ui",
+    "group": "Hard Skills",
+    "name": "Frontend Engineering",
+    "level": 8,
+    "status": "SAMPLE",
+    "summary": "Translating visual specs into semantic HTML, responsive layouts, and keyboard-accessible interactions.",
+    "details": "Focuses on predictable state, WCAG AA contrast, and layouts that hold up from mobile screens to desktop monitors."
+  },
+  {
+    "id": "sk-sys",
+    "group": "Hard Skills",
+    "name": "IT Support & Diagnostics",
+    "level": 7,
+    "status": "SAMPLE",
+    "summary": "Hardware checks, workstation troubleshooting, network basics, and incident documentation.",
+    "details": "[PLACEHOLDER] Grounded in practical IT support tasks such as resolving user issues and keeping local systems operational."
+  },
+  {
+    "id": "sk-algo",
+    "group": "Hard Skills",
+    "name": "Software Design & Logic",
+    "level": 7,
+    "status": "SAMPLE",
+    "summary": "Breaking features into clear state machines, reusable modules, and testable edge cases.",
+    "details": "[PLACEHOLDER] Expand with coursework topics or systems architecture patterns."
+  },
+  {
+    "id": "sk-comm",
+    "group": "Soft Skills",
+    "name": "Technical Communication",
+    "level": 8,
+    "status": "SAMPLE",
+    "summary": "Explaining technical issues clearly to both non-technical users and engineering teammates.",
+    "details": "Useful during support handoffs, writing concise documentation, and aligning on UI requirements."
+  },
+  {
+    "id": "sk-prob",
+    "group": "Soft Skills",
+    "name": "Structured Problem Solving",
+    "level": 8,
+    "status": "SAMPLE",
+    "summary": "Isolating root causes step by step instead of guessing at symptoms.",
+    "details": "Applied to debugging build failures, layout regressions, and hardware/software bottlenecks."
+  },
+  {
+    "id": "sk-adapt",
+    "group": "Soft Skills",
+    "name": "Self-Directed Learning",
+    "level": 9,
+    "status": "SAMPLE",
+    "summary": "Picking up new frameworks, reading specifications carefully, and iterating on feedback.",
+    "details": "Turning written design specifications into working software with measurable checks."
+  }
+]

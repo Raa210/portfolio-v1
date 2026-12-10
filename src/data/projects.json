@@ -1,0 +1,35 @@
+[
+  {
+    "id": "proj-01",
+    "title": "[PLACEHOLDER] Pip-Boy Terminal Portfolio",
+    "role": "Designer & Frontend Developer",
+    "status": "In Progress",
+    "period": "2026",
+    "description": "A retro green-phosphor portfolio shell built as a fixed-viewport device interface rather than a scrolling landing page. Features boot/login sequences, folder-tab navigation, and keyboard-first list/detail panels.",
+    "tech": ["Next.js", "React", "TypeScript", "CSS"],
+    "repoUrl": "",
+    "liveUrl": ""
+  },
+  {
+    "id": "proj-02",
+    "title": "[PLACEHOLDER] Project Slot 002",
+    "role": "To Be Provided",
+    "status": "Placeholder",
+    "period": "Pending",
+    "description": "Empty data slot ready for a real software or academic project. Update src/data/projects.json with your project title, role, technical stack, and repository links.",
+    "tech": ["JSON-Driven", "Slot Ready"],
+    "repoUrl": "",
+    "liveUrl": ""
+  },
+  {
+    "id": "proj-03",
+    "title": "[PLACEHOLDER] Project Slot 003",
+    "role": "To Be Provided",
+    "status": "Placeholder",
+    "period": "Pending",
+    "description": "Additional placeholder entry so the scrollable project list and keyboard selection highlight can be tested cleanly without adding fabricated project claims.",
+    "tech": ["JSON-Driven", "Slot Ready"],
+    "repoUrl": "",
+    "liveUrl": ""
+  }
+]

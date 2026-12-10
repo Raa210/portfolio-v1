@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ts-nextjs",
+    "category": "Frontend",
+    "name": "Next.js & React",
+    "level": 8,
+    "status": "SAMPLE",
+    "summary": "Component architecture, App Router layouts, client state management, and static prerendering.",
+    "details": "Used to build this Pip-Boy portfolio shell with accessible tabs, keyboard navigation, and modular JSON-driven views."
+  },
+  {
+    "id": "ts-typescript",
+    "category": "Frontend",
+    "name": "TypeScript",
+    "level": 8,
+    "status": "SAMPLE",
+    "summary": "Strict typing for UI state machines, data contracts, and safer refactoring.",
+    "details": "Applied across component props, keyboard event handlers, and structured portfolio datasets."
+  },
+  {
+    "id": "ts-css",
+    "category": "Frontend",
+    "name": "CSS Architecture",
+    "level": 8,
+    "status": "SAMPLE",
+    "summary": "Custom design tokens, responsive grids, CRT scanline overlays, and reduced-motion rules.",
+    "details": "Built without heavy UI frameworks to keep sharp terminal geometry and consistent contrast across viewports."
+  },
+  {
+    "id": "ts-node",
+    "category": "Backend",
+    "name": "Node.js & REST APIs",
+    "level": 6,
+    "status": "SAMPLE",
+    "summary": "Server-side JavaScript runtime, routing, and structured JSON service endpoints.",
+    "details": "[PLACEHOLDER] Add concrete backend frameworks, databases, and production services here."
+  },
+  {
+    "id": "ts-sql",
+    "category": "Backend",
+    "name": "SQL & Data Modeling",
+    "level": 6,
+    "status": "SAMPLE",
+    "summary": "Relational schemas, normalized tables, and straightforward CRUD queries.",
+    "details": "[PLACEHOLDER] Replace with specific database engines and project schemas you have worked with."
+  },
+  {
+    "id": "ts-ai",
+    "category": "AI/ML",
+    "name": "AI Tooling & Workflows",
+    "level": 6,
+    "status": "SAMPLE",
+    "summary": "Prompt design, code-assistant integration, and structured evaluation checks.",
+    "details": "[PLACEHOLDER] Update with specific ML coursework, libraries, or AI application work."
+  },
+  {
+    "id": "ts-git",
+    "category": "Tools",
+    "name": "Git & CLI Workflows",
+    "level": 7,
+    "status": "SAMPLE",
+    "summary": "Branching, commit hygiene, terminal diagnostics, and build verification.",
+    "details": "Daily workflow for version control, code review, and local environment troubleshooting."
+  }
+]

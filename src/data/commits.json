@@ -1,0 +1,112 @@
+[
+  {
+    "id": "c-f9ecf41",
+    "hash": "f9ecf41",
+    "message": "add readme.md",
+    "relativeDate": "2026-12-06",
+    "dayIndex": 83,
+    "repo": "Raa210/lexicon-shopee-id",
+    "branch": "main",
+    "summary": "Added project README documentation to lexicon-shopee-id.",
+    "url": "https://github.com/Raa210/lexicon-shopee-id/commit/f9ecf4189d658b4e73a254c675ab8727f36cf26a"
+  },
+  {
+    "id": "c-ce18a42",
+    "hash": "ce18a42",
+    "message": "first commit",
+    "relativeDate": "2026-12-06",
+    "dayIndex": 81,
+    "repo": "Raa210/lexicon-shopee-id",
+    "branch": "main",
+    "summary": "Initial repository commit for Indonesian Shopee lexicon dataset.",
+    "url": "https://github.com/Raa210/lexicon-shopee-id/commit/ce18a429027cd6f9565d9aa904d08bd6479950ff"
+  },
+  {
+    "id": "c-7ae9960",
+    "hash": "7ae9960",
+    "message": "add README.md",
+    "relativeDate": "2026-11-19",
+    "dayIndex": 65,
+    "repo": "Raa210/uts-container-rest-api-123103014",
+    "branch": "main",
+    "summary": "Added README documentation for containerized REST API coursework.",
+    "url": "https://github.com/Raa210/uts-container-rest-api-123103014/commit/7ae9960e1ed290b2dfb117d786ab5d50febd9308"
+  },
+  {
+    "id": "c-3d44cfd",
+    "hash": "3d44cfd",
+    "message": "Add Dockerfile for UTS container using REST API",
+    "relativeDate": "2026-11-19",
+    "dayIndex": 64,
+    "repo": "Raa210/uts-container-rest-api-123103014",
+    "branch": "main",
+    "summary": "Configured Docker container image for REST API assignment.",
+    "url": "https://github.com/Raa210/uts-container-rest-api-123103014/commit/3d44cfdb9894a3e84dd996040452c0c03e5925ea"
+  },
+  {
+    "id": "c-f756ada",
+    "hash": "f756ada",
+    "message": "first commit",
+    "relativeDate": "2026-11-09",
+    "dayIndex": 55,
+    "repo": "Raa210/uts-machine-learning-123103014",
+    "branch": "main",
+    "summary": "Initial commit for Machine Learning coursework repository.",
+    "url": "https://github.com/Raa210/uts-machine-learning-123103014/commit/f756ada82ae53633775ea89edc57de25e441dcef"
+  },
+  {
+    "id": "c-669defe",
+    "hash": "669defe",
+    "message": "feat: menambahkan komponen interaktif ClockDrag untuk Level 3",
+    "relativeDate": "2026-05-30",
+    "dayIndex": 28,
+    "repo": "Raa210/math-game",
+    "branch": "main",
+    "summary": "Added interactive ClockDrag component for Level 3 and updated streak icon.",
+    "url": "https://github.com/Raa210/math-game/commit/669defe63dc1f11e99c1e1d5a872b163a33de837"
+  },
+  {
+    "id": "c-c9ded53",
+    "hash": "c9ded53",
+    "message": "feat: tambah login nama siswa dan papan peringkat (leaderboard)",
+    "relativeDate": "2026-05-30",
+    "dayIndex": 27,
+    "repo": "Raa210/math-game",
+    "branch": "main",
+    "summary": "Added student name login and score leaderboard feature.",
+    "url": "https://github.com/Raa210/math-game/commit/c9ded535cad857c7f4c0e235ab58363c6419725e"
+  },
+  {
+    "id": "c-8d8b191",
+    "hash": "8d8b191",
+    "message": "feat: improve text readability, fonts, and level 1 logic fixes",
+    "relativeDate": "2026-05-27",
+    "dayIndex": 24,
+    "repo": "Raa210/math-game",
+    "branch": "main",
+    "summary": "Improved readability with Google Fonts, fixed level 1 comparison logic, and polished button states.",
+    "url": "https://github.com/Raa210/math-game/commit/8d8b19122fe3746d7451fc5d36de6c3af5e88d3e"
+  },
+  {
+    "id": "c-d21f339",
+    "hash": "d21f339",
+    "message": "Update konfigurasi database cPanel & hapus koneksi.php dari git",
+    "relativeDate": "2026-05-12",
+    "dayIndex": 14,
+    "repo": "Raa210/Portfolio",
+    "branch": "main",
+    "summary": "Updated cPanel database configuration and removed tracked koneksi.php credentials file.",
+    "url": "https://github.com/Raa210/Portfolio/commit/d21f339d9745bbff89d750546b7feb3a8d9f33df"
+  },
+  {
+    "id": "c-972fb6d",
+    "hash": "972fb6d",
+    "message": "feat: integrasi database SQLite, auth, dan CRUD dashboard pesan",
+    "relativeDate": "2026-04-27",
+    "dayIndex": 6,
+    "repo": "Raa210/Portfolio",
+    "branch": "main",
+    "summary": "Integrated SQLite database, authentication, and message CRUD dashboard.",
+    "url": "https://github.com/Raa210/Portfolio/commit/972fb6dbd6185d1f6b3120c7fb398819b513545b"
+  }
+]
